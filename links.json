@@ -457,10 +457,10 @@
       "iframeSrc": "https://sportlink-json.pages.dev/S1"
     },
     {
-      "id": "ih2",
+      "id": "sky",
       "name": "Star Sports HD 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/new?id=STEN1"
+      "iframeSrc": "https://streamxcricket-85c.pages.dev/sky"
     },
     {
       "id": "ih",
