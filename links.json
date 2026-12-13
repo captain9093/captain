@@ -415,28 +415,28 @@
       "iframeSrc": "https://sportlink-json.pages.dev/S1"
     },
     {
-      "id": "hindi-2",
+      "id": "hin2",
       "name": "Star Sports Hindi 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=STEN3"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=H2HD"
     },
     {
       "id": "eng-2",
       "name": "Star Sports HD 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=STEN1"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=E2SD"
     },
     {
       "id": "tam2",
       "name": "Star Sports Hindi 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=STENT"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=TL2HD"
     },
     {
       "id": "tel2",
       "name": "Star Sports HD 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=STENTU"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=TU2HD"
     },
     {
       "id": "kannada2",
@@ -445,10 +445,10 @@
       "iframeSrc": "https://streamxcricket.pages.dev/new?id=STENK"
     },
     {
-      "id": "iph",
+      "id": "hinsd",
       "name": "Star Sports HD 1",
       "type": "iframe",
-      "iframeSrc": "https://sportlink-json.pages.dev/S3"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=H2SD"
     },
     {
       "id": "ipe",
