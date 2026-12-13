@@ -451,10 +451,10 @@
       "iframeSrc": "https://streamxcricket.pages.dev/son?id=H2SD"
     },
     {
-      "id": "ipe",
+      "id": "dd",
       "name": "Star Sports Hindi 1",
       "type": "iframe",
-      "iframeSrc": "https://sportlink-json.pages.dev/S1"
+      "iframeSrc": "https://streamxcricket.pages.dev/drm?url=https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd?|drmScheme=clearkey&drmLicense=e13ae85417414468842cf8de441822af:978d6d696c8b097bc86e7b92b9e43c96"
     },
     {
       "id": "sky",
