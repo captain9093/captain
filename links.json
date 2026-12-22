@@ -418,25 +418,25 @@
       "id": "hin2",
       "name": "Star Sports Hindi 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=H2HD"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=H1HD"
     },
     {
       "id": "eng-2",
       "name": "Star Sports HD 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=E2SD"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=E1HD"
     },
     {
       "id": "tam2",
       "name": "Star Sports Hindi 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=TL2HD"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=TL1HD"
     },
     {
       "id": "tel2",
       "name": "Star Sports HD 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=TU2HD"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=TU1HD"
     },
     {
       "id": "kannada2",
@@ -448,7 +448,7 @@
       "id": "hinsd",
       "name": "Star Sports HD 1",
       "type": "iframe",
-      "iframeSrc": "https://streamxcricket.pages.dev/son?id=H2SD"
+      "iframeSrc": "https://streamxcricket.pages.dev/son?id=H1SD"
     },
     {
       "id": "dd",
